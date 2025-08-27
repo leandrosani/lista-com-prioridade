@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de Tarefas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lista de Tarefas</h1>
+
+  <form id="taskForm">
+    <input type="text" class="task-text" placeholder="Digite a tarefa">
+    <select class="task-priority">
+      <option value="alta">Alta</option>
+      <option value="media">Média</option>
+      <option value="baixa">Baixa</option>
+    </select>
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <div class="tasks">
+    <!--
+    <div class="task-item priority-alta">
+      <input type="checkbox" id="tarefa-1">
+      <span class="task-text">Comprar leite</span>
+      <span class="task-priority-label">Alta</span>
+      <span class="trash-btn">🗑️</span>
+    </div>
+    -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
